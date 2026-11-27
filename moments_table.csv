@@ -1,0 +1,7 @@
+moment_id,clip_id,word_language,outcome,note
+M01,S016,none,omitted,sound effect missing from the text
+M02,S018,arabic,mangled,arabic words rendered wrongly
+M03,S020,none,mangled,text invented for a non-speech sound
+M04,S022,french,mangled,french word written in arabic letters
+M05,S030,darija,mangled,darija words rendered wrongly
+M06,S013,french,correct,french phrase written correctly
