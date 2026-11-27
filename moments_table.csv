@@ -1,6 +1,0 @@
-﻿moment_id,clip_id,time_mmss,what_was_said,word_language,transcript_shows,correction
-M01,S016,0.01,sound effect not included in transcript,null,nothing,boom
-M02,S018,0.13,wrong transcript translation to arabic,arabic,الفاجر,الفجر
-M03,S020,0,transcript gave a word not in the record,null,صاحب,null
-M04,S022,0.03,french word written in arabic with no translation,french,البرودي,produit
-M05,S030,0.1,darija words translated wrong,darija,700 مليون,سبتة ومليلية
