@@ -1,0 +1,31 @@
+clip_id,source_video_id,duration_seconds,rms_dbfs,peak_dbfs,words_per_sec,echo,bg_noise,multi_speaker,low_voice,quality_1to3,understandable_1to3,code_switching,sound_effects,notes
+S001,,14.98,-18.75,-2.22,1.87,0,0,0,0,3,3,0,0,"there was a disruption, an interwined of two voices at time 00.08"
+S002,,7.83,-20.92,-5.88,1.15,0,0,1,0,3,3,0,0,no appearent problem
+S003,,14.98,-19.39,-0.77,1.6,1,0,1,0,2,3,0,1,a bit lower quality
+S004,,14.98,-17.07,-2.53,2.14,1,0,0,0,2,3,0,1,a bit lower quality
+S005,,27.26,-28.22,-10.28,2.53,0,0,0,1,2,2,0,0,low volum
+S006,,14.99,-20.98,-3.81,2.13,0,0,0,0,3,3,0,0,no appearent problem
+S007,,30,-22.37,-6.03,3.2,0,0,1,0,2,2,0,0,a bit lower quality
+S008,,14.98,-14.63,-2.95,0.07,0,0,0,0,0,3,0,1,music
+S009,,9.3,-22.11,-3.83,1.94,0,0,0,0,3,3,1,0,used french words
+S010,,15.01,-25.93,-4.73,2.27,0,0,0,1,2,2,0,0,low volum
+S011,,30,-18.22,0,2.5,0,0,0,0,3,3,0,0,no appearent problem
+S012,,10.24,-20.29,-4.21,1.66,0,0,0,1,2,3,0,0,low volum
+S013,,30,-23.12,-5.39,1.63,0,1,0,0,2,3,1,0,low volum and bg noise
+S014,,14.99,-27.78,-6.35,2.8,1,0,0,1,2,3,0,0,echo
+S015,,14.99,-20.56,-3.26,2.67,0,0,0,0,3,3,0,0,no appearent problem
+S016,,30,-23.91,-6.57,2.33,0,0,1,0,2,3,0,1,sound effects
+S017,,14.99,-21.33,-4.6,1.93,0,0,0,0,3,3,0,0,no appearent problem
+S018,,14.98,-19.01,-2.27,2.07,0,0,0,0,3,3,0,0,no appearent problem
+S019,,14.99,-20.84,-3.87,2.8,0,0,0,0,3,3,0,0,no appearent problem
+S020,,30,-15.6,0,0.03,1,1,0,0,1,0,0,0,garbage record
+S021,,13.64,-21.98,-3.98,1.17,0,0,0,0,3,3,0,0,no appearent problem
+S022,,14.98,-17.95,-2.2,2,0,0,1,0,3,3,1,0,french word used
+S023,,4.21,-19.33,-2.25,2.85,0,0,0,0,3,3,0,0,no appearent problem
+S024,,8.64,-26.04,-9.06,1.62,0,0,0,0,3,3,0,0,no appearent problem
+S025,,7.22,-21.63,-4.18,3.05,0,0,0,0,3,3,0,0,no appearent problem
+S026,,14.98,-26.02,-6.07,1.74,0,1,1,1,2,2,0,0,a portion of the record had the quality drop
+S027,,15.01,-27.82,-8.82,2.07,0,0,0,0,3,3,0,0,no appearent problem
+S028,,4.98,-19.4,-4.06,2.41,0,0,0,0,3,3,0,0,no appearent problem
+S029,,14.99,-25.39,-6.74,2.4,1,0,0,0,2,3,0,0,some echo
+S030,,30,-29.31,-6.64,1.87,0,0,0,0,3,3,0,0,no appearent problem
